@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "nanobanana-slides": {
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "GEMINI_API_KEY": "YOUR_GEMINI_API_KEY_HERE",
+        "SLIDE_OUTPUT_DIR": "./out",
+        "NANOBANANA_MODEL": "gemini-2.5-flash-image"
+      }
+    }
+  }
+}
